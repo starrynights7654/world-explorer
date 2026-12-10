@@ -1,29 +1,44 @@
 # World Explorer
 
-A first public static prototype for a worldwide place-discovery website.
+A responsive, static worldwide place-discovery website.
 
-## Current features
-- Responsive landing page and navigation
-- Interactive Leaflet map
-- OpenStreetMap map tiles with attribution
-- User-submitted place-name search via the public Nominatim geocoder (no autocomplete)
-- Featured destination shortcuts
+## Live website
+https://starrynights7654.github.io/world-explorer/
 
-## Run and deploy
-This is a static website. Open `index.html` locally, or enable GitHub Pages in the repository settings and select the `main` branch and `/(root)` folder.
+## Available in this launch version
+- Responsive homepage and mobile navigation.
+- Interactive world map using Leaflet and OpenStreetMap.
+- Place search using the public Nominatim geocoder.
+- Eight featured destination summaries and map markers.
+- Destination filters for culture, nature, cities and local gems.
+- Save places locally in the current browser.
+- Share a destination link and use the Surprise Me feature.
+- Travel-planning and responsible-travel tips.
+- Interface translations for 12 languages (some secondary content remains in English).
+- Three clearly labelled, planned contributor earning opportunities.
+- Basic SEO metadata, structured data, robots.txt and XML sitemap.
 
-## Important service and launch limitations
-- This is an early prototype, not a scalable production map service.
-- OpenStreetMap data is open, but the community tile servers are capacity-limited and governed by a usage policy: https://operations.osmfoundation.org/policies/tiles/
-- The public Nominatim service has a strict usage policy, including a maximum of one request per second and no autocomplete or bulk geocoding: https://operations.osmfoundation.org/policies/nominatim/
-- Demo photographs are loaded from Unsplash URLs; verify image licensing and use original/licensed images before commercial launch.
-- No user accounts, database, uploads, moderation, creator payments, or AdSense integration exist yet.
-- Do not add ads until the site has substantial original content and complies with AdSense policies.
+## Important limitations
+This is a static launch version, not yet a full social network or monetized travel marketplace.
 
-## Planned next stages
-1. Add secure authentication and a database.
-2. Build moderated original photo and story submissions.
-3. Add destination detail pages and search-engine metadata.
-4. Replace prototype map/geocoding services with providers suitable for expected traffic.
-5. Build creator/partner features with a separate, reliable funding source.
-6. Apply for AdSense only after content and policy readiness.
+- No user registration, login, public profiles, database, public photo/video uploads, comments, moderation dashboard or creator dashboard.
+- Saved places are stored only in local browser storage on the current device. They do not sync between devices.
+- Contributor earning opportunities are plans only. No applications, rates, commissions, payment processing or payouts are active.
+- No AdSense code or advertising is installed.
+- Destination summaries are introductory, not live travel advice. Verify entry rules, opening hours, local safety and access through official sources.
+- Demo photography is loaded from Unsplash image URLs. Check image terms and replace with owned or properly licensed images before commercial use.
+- The public OpenStreetMap tile service is capacity-limited and subject to its usage policy: https://operations.osmfoundation.org/policies/tiles/
+- The public Nominatim geocoder has a strict usage policy, including a maximum of one request per second and restrictions on autocomplete and bulk use: https://operations.osmfoundation.org/policies/nominatim/
+- For significant traffic, arrange an appropriate tile/geocoding provider and caching strategy instead of assuming community services are unlimited.
+
+## Before a production community launch
+1. Choose and configure a secure backend for authentication, database and file storage.
+2. Add server-side validation, abuse prevention, rate limits, reporting and human moderation.
+3. Publish privacy, terms, contributor licence, payout, refund and business-partner policies reviewed for applicable laws.
+4. Establish a real, funded revenue source before promising contributor earnings.
+5. Add payment provider integration and identity/tax checks where legally required.
+6. Use original/licensed content and verify AdSense policy and eligibility before applying.
+7. Test performance, accessibility, mobile layouts, backups and security.
+
+## Deploy
+GitHub Pages is configured to publish the static site from the `main` branch root. Changes committed to `main` are published automatically after the Pages deployment completes.
