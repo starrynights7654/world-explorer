@@ -15,8 +15,11 @@ https://starrynights7654.github.io/world-explorer/
 - Share a destination link and use the Surprise Me feature.
 - Travel-planning and responsible-travel tips.
 - Interface translations for 12 languages (some secondary content remains in English).
-- Three clearly labelled, planned contributor earning opportunities.
-- Basic SEO metadata, structured data, robots.txt and XML sitemap.
+- Eight original destination guide pages with page-specific metadata and structured data.
+- About and privacy information pages.
+- International editorial standards focused on useful, original content.
+- Page-specific titles, descriptions, canonical URLs, Open Graph metadata and Article/FAQ structured data.
+- XML sitemap covering the homepage, destination guides and trust pages; robots.txt points to the sitemap.
 
 ## Important limitations
 This is a static launch version, not yet a full social network or monetized travel marketplace.
