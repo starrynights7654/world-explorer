@@ -1,0 +1,29 @@
+# World Explorer
+
+> World Explorer is a free interactive world map and destination discovery website. Visitors can search for places on a live map, explore destination cards, and read practical, thoughtful travel guides covering local culture, transport, seasonal advice and responsible visiting.
+
+World Explorer is an independent, static website with no user accounts or uploads. Its destination guides focus on understanding places — their neighbourhoods, culture, landscapes and everyday life — rather than only listing famous attractions. New guides and stories are added over time.
+
+## Main pages
+
+- [World Explorer — Interactive World Map](https://starrynights7654.github.io/world-explorer/): Free interactive map with place search, destination cards and links to every travel guide.
+- [About World Explorer](https://starrynights7654.github.io/world-explorer/about.html): What the project is, who it is for, and its editorial approach to places and cultures.
+- [Privacy Policy](https://starrynights7654.github.io/world-explorer/privacy.html): How the site handles browser storage, map searches and third-party services.
+
+## Destination guides
+
+- [Kyoto, Japan: A Thoughtful Visitor's Guide](https://starrynights7654.github.io/world-explorer/guides/kyoto-japan.html): Historic districts, temples, gardens, seasonal travel, local etiquette and practical transport tips for Kyoto.
+- [Patagonia Travel Guide: Argentina and Chile](https://starrynights7654.github.io/world-explorer/guides/patagonia-travel-guide.html): Seasons, long distances, hiking preparation, transport and responsible travel across Argentine and Chilean Patagonia.
+- [Istanbul, Türkiye: Neighbourhoods, Culture and Practical Tips](https://starrynights7654.github.io/world-explorer/guides/istanbul-turkiye.html): Historic sights, neighbourhood walks, public transport, food culture and respectful travel in Istanbul.
+- [Sargodha, Pakistan: Local Culture, Citrus and Visitor Tips](https://starrynights7654.github.io/world-explorer/guides/sargodha-pakistan.html): Sargodha's citrus-growing identity, local markets, food, transport and practical visitor tips.
+- [Paris, France: A Practical Guide Beyond the Landmarks](https://starrynights7654.github.io/world-explorer/guides/paris-france.html): Neighbourhood ideas, museum planning, public transport tips and exploring Paris respectfully.
+- [Machu Picchu, Peru: Tickets, Routes and Responsible Visiting](https://starrynights7654.github.io/world-explorer/guides/machu-picchu-peru.html): Advance tickets, route planning, altitude awareness, heritage protection and responsible visits to Machu Picchu.
+- [Bali, Indonesia: Culture, Landscapes and Responsible Travel](https://starrynights7654.github.io/world-explorer/guides/bali-indonesia.html): Rice landscapes, temples, transport, local customs and responsible island travel in Bali.
+- [Cape Town, South Africa: A Practical City and Nature Guide](https://starrynights7654.github.io/world-explorer/guides/cape-town-south-africa.html): Table Mountain, coastal neighbourhoods, outdoor safety, local culture and practical transport in Cape Town.
+
+## Optional
+
+- [World Journal / Blog](https://starrynights7654.github.io/world-explorer/blog.html): Travel stories about local people, culture and places worth understanding.
+- [Open Data](https://starrynights7654.github.io/world-explorer/open-data.html): Open data sources and credits used by the map and guides.
+- [Contact](https://starrynights7654.github.io/world-explorer/contact.html): How to contact the World Explorer project.
+- [Sitemap](https://starrynights7654.github.io/world-explorer/sitemap.xml): Machine-readable list of all pages on the site.
