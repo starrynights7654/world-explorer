@@ -20,6 +20,7 @@ World Explorer is an independent, static website with no user accounts or upload
 - [Machu Picchu, Peru: Tickets, Routes and Responsible Visiting](https://starrynights7654.github.io/world-explorer/guides/machu-picchu-peru.html): Advance tickets, route planning, altitude awareness, heritage protection and responsible visits to Machu Picchu.
 - [Bali, Indonesia: Culture, Landscapes and Responsible Travel](https://starrynights7654.github.io/world-explorer/guides/bali-indonesia.html): Rice landscapes, temples, transport, local customs and responsible island travel in Bali.
 - [Cape Town, South Africa: A Practical City and Nature Guide](https://starrynights7654.github.io/world-explorer/guides/cape-town-south-africa.html): Table Mountain, coastal neighbourhoods, outdoor safety, local culture and practical transport in Cape Town.
+- [London, England: A Thoughtful City Guide](https://starrynights7654.github.io/world-explorer/guides/london-england.html): Neighbourhoods, museums, parks, public transport, accessibility and considerate travel in London.
 
 ## Optional
 
